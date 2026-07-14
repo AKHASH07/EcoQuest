@@ -116,9 +116,8 @@ This project is licensed under the MIT License.
 
 ## 👨‍💻 Author
 
-**Your Name**
+**AKHASH**
 
-GitHub: https://github.com/your-username
 
 ---
 
